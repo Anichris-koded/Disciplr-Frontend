@@ -82,6 +82,9 @@
   --ease-bounce: cubic-bezier(var(--motion-easing-bounce));
   --ease-smooth: cubic-bezier(var(--motion-easing-smooth));
 
+  /* Shadow scale aliases */
+  --shadow-tooltip: var(--shadow-level-3);
+
   /* Names previously referenced by components but never defined */
   --text-primary: var(--text);
   --text-secondary: var(--muted);
